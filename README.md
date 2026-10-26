@@ -1,19 +1,14 @@
-# 😊 Sobre mim
-
 Olá! :)
 
 Me chamo Guilherme, tenho 19 anos e sou Estagiário de Engenharia de Software no <img src="https://cdn.simpleicons.org/nubank" width="22" align="absmiddle" />
 
-Atualmente estou cursando o terceiro período de Análise e Desenvolvimento de Sistemas no Mackenzie. Tenho experiência prática em C#, .NET, Java, Spring, monitoramento e documentação.
+Sou estudante de Análise e Desenvolvimento de Sistemas no Mackenzie. Tenho experiência prática em Clojure, Python, C#, .NET, Java, Spring, monitoramento e documentação.
+
 <div align="center">
   <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExOW4wMzBvdjZ5NzVjMW5zMXJ3YjNjdXF5anExaWozcWZiejNvdTVpNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/bnXDb68JTcr4I/giphy.gif" width="40%" alt="dexter" />
 </div>
 
-
-
-Recentemente, expandi meu conjunto de ferramentas explorando Clojure e programação funcional — uma mudança que aguçou meu pensamento analítico e minha capacidade de resolver problemas complexos com soluções elegantes e imutáveis. Essa nova perspectiva complementa meu conhecimento atual e reforça minha metodologia de trabalho que é a boa prática de escrever código limpo e de fácil manutenção.
-
-Além do trabalho técnico, sou conhecido pela minha comunicação clara e amigável, que promove um ambiente de equipe colaborativo.
+Além do conteúdo técnico, gosto de jogos competitivos, futebol e música. Tento sempre manter minha comunicação clara e amigável, que promove um ambiente mais versátil, e confortável para ambos os lados.
 
 ---
 
