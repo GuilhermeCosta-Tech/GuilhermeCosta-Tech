@@ -1,29 +1,13 @@
-Olá! :)
+Olá! :) 
 
-Me chamo Guilherme, tenho 19 anos e sou Estagiário de Engenharia de Software no <img src="https://cdn.simpleicons.org/nubank" width="22" align="absmiddle" />
-
-Sou estudante de Análise e Desenvolvimento de Sistemas no Mackenzie. Tenho experiência prática em Clojure, Python, C#, .NET, Java, Spring, monitoramento e documentação.
-
-<div align="center">
-  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExOW4wMzBvdjZ5NzVjMW5zMXJ3YjNjdXF5anExaWozcWZiejNvdTVpNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/bnXDb68JTcr4I/giphy.gif" width="40%" alt="dexter" />
-</div>
-
-Além do conteúdo técnico, gosto de jogos competitivos, futebol e música. Tento sempre manter minha comunicação clara e amigável, que promove um ambiente mais versátil, e confortável para ambos os lados.
-
----
-
-## 🌐 Conecte-se Comigo
-
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:guilhermecosta.tech@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat-square)](www.linkedin.com/in/guilhermecosta-tech)
-[![LeetCode](https://img.shields.io/badge/-LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/guilhermecosta-tech/)
-
----
+Sou estudante de Análise e Desenvolvimento de Sistemas. Tenho experiência prática em Clojure, Python, C#, .NET, Java, Spring, monitoramento e escalabilidade.
 
 ### 👨🏻‍💻 Hard Skills
 
 #### Back-end
 <div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+       width="48" alt="Py" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg"
        width="48" alt="C#" />
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/clojure/clojure-original.svg"
@@ -48,6 +32,8 @@ Além do conteúdo técnico, gosto de jogos competitivos, futebol e música. Ten
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
        width="48" alt="MySQL" />
+   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/datomic.svg"
+       width="48" alt="Datomic" />
          <img src="https://www.vectorlogo.zone/logos/google_bigquery/google_bigquery-icon.svg"
        width="48" alt="BigQuery" />
   <img align="auto" alt="SQL Server" height="auto" width="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-original.svg">
@@ -57,21 +43,34 @@ Além do conteúdo técnico, gosto de jogos competitivos, futebol e música. Ten
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg"
        width="48" alt="GCP" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg"
+       width="48" alt="AWS" />
+ </div>
 
 #### Ferramentas
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
        width="48" alt="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/databricks.svg"
+       width="48" alt="databricks" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg"
+       width="48" alt="Graphana" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg"
+       width="48" alt="Kubernetes" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/claude/claude-original.svg"
+       width="48" alt="claude" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg"
        width="48" alt="GitLab" />
  </div>
-
-
-
-
-
-
-
-
+ 
 ---
 
+Além do conteúdo técnico, gosto de jogos competitivos, futebol e música. Mantenho minha comunicação clara e amigável, o que promove um ambiente mais versátil e confortável para ambos os lados.
+
+## 🌐 Conecte-se Comigo
+
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:guilhermecosta.tech@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat-square)](www.linkedin.com/in/guilhermecosta-tech)
+[![LeetCode](https://img.shields.io/badge/-LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/guilhermecosta-tech/)
+
+---
